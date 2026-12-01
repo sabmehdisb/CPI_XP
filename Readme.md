@@ -1,4 +1,4 @@
-# Computing Coverage-Based Abductive Explanations for Tree-Based Models
+# Computing Coverage-Based Prime Implicant Explanations for Tree-Based Models
 
 ## Supplementary Material
 
@@ -124,4 +124,23 @@ python3 sources/pyxai/pyxai/examples/RF/run_all_coverage_RF.py
 For Boosted Trees:
 ```
 python3 sources/pyxai/pyxai/examples/RF/run_all_coverage_BT.py
+```
+
+---
+
+## Citation
+
+If you use this code, please cite our paper:
+
+> Gilles Audemard, Sylvie Coste-Marquis, Pierre Marquis, Mehdi Sabiri and Nicolas Szczepanski. *Computing Coverage-Based Prime Implicant Explanations for Tree-Based Models*. In Proceedings of the International Joint Conference on Artificial Intelligence (IJCAI-ECAI 2026), pages 4143–4151, 2026. [doi:10.24963/ijcai.2026/461](https://doi.org/10.24963/ijcai.2026/461)
+
+```bibtex
+@inproceedings{AudemardCMSS26,
+  author    = {Gilles Audemard and Sylvie Coste{-}Marquis and Pierre Marquis and Mehdi Sabiri and Nicolas Szczepanski},
+  title     = {Computing Coverage-Based Prime Implicant Explanations for Tree-Based Models},
+  booktitle = {Proceedings of the International Joint Conference on Artificial Intelligence ({IJCAI-ECAI} 2026)},
+  pages     = {4143--4151},
+  year      = {2026},
+  doi       = {10.24963/ijcai.2026/461}
+}
 ```
