@@ -68,7 +68,7 @@ This archive contains the following resources:
 ## Setup
 
 - Ensure you are using a Linux OS and Python version ≥ 3.12.7
-- Install Pyxai. Follow these [instructions](https://www.cril.univ-artois.fr/pyxai/documentation/installation/github/).  
+- Install PyXAI. Follow these [instructions](https://www.cril.univ-artois.fr/pyxai/documentation/installation/github/).  
   Instead of cloning the software, please use the source provided in this archive.
 - Install the required dependencies:
   ```
